@@ -52,8 +52,8 @@ const localBusinessSchema = {
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": -18.888046,
-    "longitude": -48.245050,
+    "latitude": -18.887955,
+    "longitude": -48.242565,
   },
   "openingHoursSpecification": [
     {
