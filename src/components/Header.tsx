@@ -176,6 +176,15 @@ export default function Header() {
                 {link.label}
               </a>
             ))}
+            <Link
+              href="/localizacao"
+              className="text-sm font-medium transition-colors duration-200"
+              style={{ color: "var(--text-muted)" }}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "var(--yellow)")}
+              onMouseLeave={(e) => (e.currentTarget.style.color = "var(--text-muted)")}
+            >
+              Localização
+            </Link>
 
             <Link
               href="/orcamento"
@@ -313,6 +322,14 @@ export default function Header() {
                 {link.label}
               </a>
             ))}
+            <Link
+              href="/localizacao"
+              onClick={() => setMenuOpen(false)}
+              className="text-base font-medium py-3 border-b"
+              style={{ color: "var(--text-muted)", borderColor: "rgba(255,215,0,0.1)" }}
+            >
+              Localização
+            </Link>
 
             <Link
               href="/orcamento"
