@@ -341,7 +341,7 @@ export default function Portfolio() {
             </p>
             {/* Gatilho de confiança */}
             <div className="flex flex-wrap gap-4 mt-4">
-              {["Orçamento gratuito", "Resposta em até 2h", "+500 projetos entregues"].map((t) => (
+              {["Orçamento gratuito", "+500 projetos entregues"].map((t) => (
                 <span key={t} className="flex items-center gap-1.5 text-xs font-semibold" style={{ color: "var(--yellow)" }}>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
                     <polyline points="20 6 9 17 4 12" />

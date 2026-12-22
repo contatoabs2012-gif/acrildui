@@ -311,7 +311,7 @@ export default function LocalizacaoPage() {
                 >
                   (34) 99765-0505
                 </a>
-                <p className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>Resposta rápida • Orçamento sem compromisso</p>
+                <p className="text-xs mt-1" style={{ color: "var(--text-muted)" }}>Orçamento sem compromisso</p>
               </div>
 
             </div>
@@ -419,7 +419,7 @@ export default function LocalizacaoPage() {
           </h2>
           <p className="text-sm mb-8" style={{ color: "var(--text-muted)" }}>
             Visite-nos na Av. Dom Pedro II, 705 ou solicite seu orçamento agora pelo WhatsApp.
-            Resposta rápida e sem compromisso.
+            Orçamento sem compromisso.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a

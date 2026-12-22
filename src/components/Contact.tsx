@@ -67,7 +67,7 @@ export default function Contact() {
             Fale com a AcrilUdi
           </h2>
           <p style={{ color: "var(--text-muted)" }}>
-            Solicite um orçamento ou tire suas dúvidas. Respondemos rapidamente!
+            Solicite um orçamento ou tire suas dúvidas.
           </p>
         </div>
 

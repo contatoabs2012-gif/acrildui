@@ -4,7 +4,7 @@ import OrcamentoClient from "./OrcamentoClient";
 export const metadata: Metadata = {
   title: "Solicitar Orçamento | AcrilUdi",
   description:
-    "Solicite um orçamento gratuito para comunicação visual em Uberlândia. Fachadas, placas, impressão digital e acrílicos personalizados. Resposta em até 2h.",
+    "Solicite um orçamento gratuito para comunicação visual em Uberlândia. Fachadas, placas, impressão digital e acrílicos personalizados.",
 };
 
 export default function OrcamentoPage() {

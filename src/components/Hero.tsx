@@ -159,7 +159,7 @@ export default function Hero() {
 
             {/* Gatilhos de confiança */}
             <div className="flex flex-wrap gap-4 mt-5">
-              {["Orçamento gratuito", "Resposta em até 2h", "Desde 2007"].map((t) => (
+              {["Orçamento gratuito", "Desde 2007"].map((t) => (
                 <span key={t} className="flex items-center gap-1.5 text-xs font-semibold" style={{ color: "var(--text-muted)" }}>
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" style={{ color: "var(--yellow)" }}>
                     <polyline points="20 6 9 17 4 12" />

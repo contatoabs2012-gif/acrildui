@@ -101,7 +101,7 @@ export default function ServicePageClient({ slug }: { slug: string }) {
 
             {/* Trust badges */}
             <div className="flex flex-wrap gap-3 mb-8">
-              {["Orçamento gratuito", "Resposta em até 2h", "+17 anos"].map((badge) => (
+              {["Orçamento gratuito", "+17 anos"].map((badge) => (
                 <span
                   key={badge}
                   className="px-3 py-1.5 rounded-full text-xs font-semibold"

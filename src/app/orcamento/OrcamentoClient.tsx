@@ -81,7 +81,7 @@ export default function OrcamentoClient() {
             <span style={{ color: "var(--yellow)" }}>Orçamento</span>
           </h1>
           <p className="text-base md:text-lg max-w-xl" style={{ color: "var(--text-muted)" }}>
-            Preencha o formulário abaixo e receba uma resposta em até 2 horas via WhatsApp.
+            Preencha o formulário abaixo e envie seu pedido de orçamento pelo WhatsApp.
             Orçamento 100% gratuito e sem compromisso.
           </p>
         </div>
@@ -302,7 +302,7 @@ export default function OrcamentoClient() {
               <div className="flex flex-col gap-3">
                 {[
                   { icon: "✓", text: "Orçamento 100% gratuito" },
-                  { icon: "✓", text: "Resposta em até 2 horas" },
+                  { icon: "✓", text: "Orçamento sem compromisso" },
                   { icon: "✓", text: "+17 anos de experiência" },
                   { icon: "✓", text: "Produção e instalação" },
                   { icon: "✓", text: "Atendimento em Uberlândia e região" },
