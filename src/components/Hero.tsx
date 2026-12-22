@@ -137,7 +137,7 @@ export default function Hero() {
                 href="https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-3 px-6 md:px-8 py-3 md:py-4 rounded-full font-bold text-sm md:text-base transition-all duration-200 hover:scale-105"
+                className="btn-wa inline-flex items-center justify-center gap-3 px-6 md:px-8 py-3 md:py-4 rounded-full font-bold text-sm md:text-base transition-all duration-200 hover:scale-105"
                 style={{ backgroundColor: "var(--yellow)", color: "#000" }}
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">

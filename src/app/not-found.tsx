@@ -57,7 +57,7 @@ export default function NotFound() {
             href="https://wa.me/5534997650505?text=Olá!"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-3 rounded-full font-bold text-base transition-all duration-200"
+            className="btn-wa px-8 py-3 rounded-full font-bold text-base transition-all duration-200"
             style={{
               border: "1px solid rgba(255,215,0,0.5)",
               color: "var(--yellow)",

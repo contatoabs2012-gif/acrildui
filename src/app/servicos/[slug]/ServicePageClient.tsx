@@ -120,7 +120,7 @@ export default function ServicePageClient({ slug }: { slug: string }) {
               href={service.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-base transition-all duration-200"
+              className="btn-wa inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold text-base transition-all duration-200"
               style={{ backgroundColor: "var(--yellow)", color: "#000" }}
               onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.85")}
               onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
@@ -231,7 +231,7 @@ export default function ServicePageClient({ slug }: { slug: string }) {
             href={service.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-10 py-4 rounded-full font-black text-lg transition-all duration-200"
+            className="btn-wa inline-flex items-center gap-2 px-10 py-4 rounded-full font-black text-lg transition-all duration-200"
             style={{ backgroundColor: "var(--yellow)", color: "#000" }}
             onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.85")}
             onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}

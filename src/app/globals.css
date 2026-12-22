@@ -25,6 +25,12 @@ body {
   color: var(--text-primary);
 }
 
+.btn-wa {
+  background-color: #25D366 !important;
+  border-color: #25D366 !important;
+  color: #000 !important;
+}
+
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--bg-secondary); }
 ::-webkit-scrollbar-thumb { background: var(--yellow); border-radius: 3px; }

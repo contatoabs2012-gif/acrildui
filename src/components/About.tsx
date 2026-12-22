@@ -63,7 +63,7 @@ export default function About() {
               href="https://wa.me/5534997650505?text=Olá! Gostaria de conhecer mais sobre a AcrilUdi."
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 mt-8 px-7 py-3 rounded-full font-bold transition-all duration-200 hover:scale-105"
+              className="btn-wa inline-flex items-center gap-2 mt-8 px-7 py-3 rounded-full font-bold transition-all duration-200 hover:scale-105"
               style={{ backgroundColor: "var(--yellow)", color: "#000" }}
             >
               Fale conosco

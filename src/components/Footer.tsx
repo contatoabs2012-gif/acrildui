@@ -62,7 +62,7 @@ export default function Footer() {
                 href="https://wa.me/5534997650505"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
+                className="btn-wa w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-200 hover:scale-110"
                 style={{ backgroundColor: "rgba(255,215,0,0.12)", color: "var(--yellow)" }}
                 aria-label="WhatsApp AcrilUdi"
               >

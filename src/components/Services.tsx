@@ -115,7 +115,7 @@ export default function Services() {
                 href={service.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-2 text-sm font-bold flex items-center gap-1 transition-all duration-200"
+                className="btn-wa mt-2 text-sm font-bold flex items-center gap-1 transition-all duration-200"
                 style={{ color: "var(--yellow)" }}
               >
                 Solicitar Orçamento

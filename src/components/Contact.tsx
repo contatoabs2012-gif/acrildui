@@ -82,16 +82,16 @@ export default function Contact() {
                 rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
                 className="flex items-center gap-4 p-5 rounded-2xl transition-all duration-200 hover:-translate-y-0.5 group"
                 style={{
-                  backgroundColor: item.highlight ? "rgba(255,215,0,0.1)" : "var(--bg-card)",
+                  backgroundColor: item.highlight ? "rgba(37,211,102,0.12)" : "var(--bg-card)",
                   border: item.highlight
-                    ? "1px solid rgba(255,215,0,0.35)"
+                    ? "1px solid rgba(37,211,102,0.45)"
                     : "1px solid rgba(255,215,0,0.08)",
                 }}
               >
                 <div
                   className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
                   style={{
-                    backgroundColor: item.highlight ? "var(--yellow)" : "rgba(255,215,0,0.12)",
+                    backgroundColor: item.highlight ? "#25D366" : "rgba(255,215,0,0.12)",
                     color: item.highlight ? "#000" : "var(--yellow)",
                   }}
                 >

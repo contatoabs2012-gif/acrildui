@@ -195,7 +195,7 @@ export default function OrcamentoClient() {
 
               <button
                 type="submit"
-                className="flex items-center justify-center gap-3 w-full py-4 rounded-full font-black text-base transition-all duration-200"
+                className="btn-wa flex items-center justify-center gap-3 w-full py-4 rounded-full font-black text-base transition-all duration-200"
                 style={{ backgroundColor: "var(--yellow)", color: "#000" }}
                 onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.85")}
                 onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
@@ -220,7 +220,7 @@ export default function OrcamentoClient() {
                   href="https://wa.me/5534997650505"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-sm transition-colors"
+                  className="btn-wa flex items-center gap-3 text-sm transition-colors"
                   style={{ color: "var(--text-muted)" }}
                 >
                   <span

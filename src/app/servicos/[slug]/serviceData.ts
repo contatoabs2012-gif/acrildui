@@ -70,18 +70,31 @@ export const services: Record<string, ServiceData> = {
       "https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento para placas e sinalização.",
   },
   "impressao-digital": {
-    title: "Impressão Digital",
-    subtitle: "Cores vibrantes e alta resolução para sua comunicação",
+    title: "Adesivos e Impressão Digital",
+    subtitle: "Adesivo personalizado em vinil, com entrega e aplicação",
     description:
-      "Adesivos personalizados, banners, faixas e lonas com impressão digital de alta resolução. Materiais duráveis para uso interno e externo.",
+      "Adesivos personalizados para carro, parede, vitrine e porta de vidro, além de banners, faixas e lonas. Impressão digital em Uberlândia, com entrega e aplicação.",
     items: [
-      "Adesivos personalizados",
+      "Adesivos personalizados em vinil",
+      "Adesivos para carro e frota",
+      "Adesivos de parede",
+      "Adesivos para vitrine e porta de vidro",
+      "Adesivo jateado",
+      "Adesivo recortado",
       "Banners e faixas",
       "Lonas impressas",
-      "Adesivos para veículos",
       "Materiais para PDV",
+      "Impressão para gráficas e revendas",
     ],
     faqs: [
+      {
+        q: "Vocês entregam e aplicam os adesivos?",
+        a: "Sim, fazemos a entrega e também a aplicação dos adesivos.",
+      },
+      {
+        q: "Fazem impressão para gráficas e revendas?",
+        a: "Sim, atendemos gráficas e revendas com preço por metro. Fale com a gente pelo WhatsApp para um orçamento.",
+      },
       {
         q: "Qual resolução de impressão?",
         a: "Trabalhamos com impressão de até 1440 dpi para garantir qualidade em qualquer tamanho.",
@@ -97,7 +110,7 @@ export const services: Record<string, ServiceData> = {
     ],
     image: "/servicos/impressao-digital.webp",
     whatsapp:
-      "https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento para impressão digital.",
+      "https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento para adesivos ou impressão digital.",
   },
   acrilicos: {
     title: "Acrílicos Personalizados",

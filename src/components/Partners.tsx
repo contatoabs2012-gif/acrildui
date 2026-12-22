@@ -83,7 +83,7 @@ export default function Partners() {
             href="https://wa.me/5534997650505?text=Olá! Gostaria de saber mais sobre como me tornar parceiro da AcrilUdi."
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-sm transition-all duration-200 hover:scale-105"
+            className="btn-wa inline-flex items-center gap-2 px-7 py-3 rounded-full font-bold text-sm transition-all duration-200 hover:scale-105"
             style={{ backgroundColor: "var(--yellow)", color: "#000" }}
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

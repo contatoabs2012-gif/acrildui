@@ -355,7 +355,7 @@ export default function Portfolio() {
             href="https://wa.me/5534997650505?text=Olá! Vi o portfólio da AcrilUdi e gostaria de solicitar um orçamento."
             target="_blank"
             rel="noopener noreferrer"
-            className="flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 rounded-full font-bold text-base transition-all duration-200 hover:scale-105 whitespace-nowrap"
+            className="btn-wa flex-shrink-0 inline-flex items-center gap-3 px-8 py-4 rounded-full font-bold text-base transition-all duration-200 hover:scale-105 whitespace-nowrap"
             style={{ backgroundColor: "var(--yellow)", color: "#000" }}
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">

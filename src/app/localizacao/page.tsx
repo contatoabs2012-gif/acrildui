@@ -117,11 +117,9 @@ const faqSchema = {
 
 const services = [
   { label: "Placas e Sinalização", href: "/servicos/placas-sinalizacao" },
-  { label: "Impressão Digital", href: "/servicos/impressao-digital" },
-  { label: "Letras Caixas e Fachadas", href: "/servicos/letras-caixas-fachadas" },
-  { label: "Acrílicos e Troféus", href: "/servicos/acrilicos-trofeus" },
-  { label: "Adesivos e Banners", href: "/servicos/adesivos-banners" },
-  { label: "Sinalização de Trânsito", href: "/servicos/sinalizacao-transito" },
+  { label: "Adesivos e Impressão Digital", href: "/servicos/impressao-digital" },
+  { label: "Letras Caixas e Fachadas", href: "/servicos/fachadas" },
+  { label: "Acrílicos e Troféus", href: "/servicos/acrilicos" },
 ];
 
 const cities = [
@@ -191,7 +189,7 @@ export default function LocalizacaoPage() {
                 href="https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm transition-all hover:brightness-110"
+                className="btn-wa inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-sm transition-all hover:brightness-110"
                 style={{ backgroundColor: "var(--yellow)", color: "#000" }}
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
@@ -308,7 +306,7 @@ export default function LocalizacaoPage() {
                   href="https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-bold text-lg transition-colors hover:text-yellow-300"
+                  className="btn-wa font-bold text-lg transition-colors hover:text-yellow-300"
                   style={{ color: "var(--yellow)" }}
                 >
                   (34) 99765-0505
@@ -428,7 +426,7 @@ export default function LocalizacaoPage() {
               href="https://wa.me/5534997650505?text=Olá! Gostaria de um orçamento."
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl font-bold transition-all hover:brightness-110"
+              className="btn-wa inline-flex items-center gap-2 px-8 py-4 rounded-xl font-bold transition-all hover:brightness-110"
               style={{ backgroundColor: "var(--yellow)", color: "#000" }}
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
