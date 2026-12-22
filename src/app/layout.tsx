@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
+import GoogleAds from "@/components/GoogleAds";
 
 const geist = Geist({
   variable: "--font-geist-sans",
@@ -86,6 +87,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased min-h-screen" style={{ backgroundColor: "var(--bg-primary)", color: "var(--text-primary)" }}>
         {children}
+        <GoogleAds />
       </body>
     </html>
   );

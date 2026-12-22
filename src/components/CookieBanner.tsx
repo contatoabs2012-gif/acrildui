@@ -21,6 +21,9 @@ export default function CookieBanner() {
 
   function acceptEssential() {
     localStorage.setItem("acriludi_cookie_consent", "essential");
+    (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag?.("consent", "update", {
+      ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied",
+    });
     setVisible(false);
   }
 

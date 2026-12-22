@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackWhatsApp } from "@/components/GoogleAds";
 import PageLayout from "@/components/PageLayout";
 
 const services = [
@@ -45,6 +46,7 @@ export default function OrcamentoClient() {
       `*Prazo desejado:* ${form.prazo || "Não informado"}\n\n` +
       `*Descrição:*\n${form.descricao}`;
     const url = `https://wa.me/5534997650505?text=${encodeURIComponent(msg)}`;
+    trackWhatsApp();
     window.open(url, "_blank");
   }
 

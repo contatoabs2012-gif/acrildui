@@ -49,7 +49,7 @@ const sections = [
     title: "Cookies",
     content: (
       <>
-        <p className="mb-3">Utilizamos dois tipos de cookies:</p>
+        <p className="mb-3">Utilizamos três tipos de cookies:</p>
         <ul className="flex flex-col gap-2 list-disc list-inside">
           <li>
             <strong style={{ color: "#fff" }}>Funcionais:</strong> necessários para o funcionamento básico do site.
@@ -58,6 +58,10 @@ const sections = [
           <li>
             <strong style={{ color: "#fff" }}>Analíticos:</strong> Google Analytics para entender como os visitantes
             usam o site. Você pode recusar esses cookies na barra de consentimento.
+          </li>
+          <li>
+            <strong style={{ color: "#fff" }}>Publicidade:</strong> Google Ads para medir o resultado dos nossos
+            anúncios, como cliques no botão de WhatsApp. Ao escolher &quot;Essenciais&quot;, esses cookies são recusados.
           </li>
         </ul>
       </>
